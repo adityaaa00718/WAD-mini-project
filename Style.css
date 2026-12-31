@@ -1,0 +1,189 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 35px;
+    width: 90%;
+    max-width: 650px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255,255,255,0.15);
+}
+
+h1 {
+    color: #00e5ff;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.subtitle {
+    color: #cccccc;
+    margin-bottom: 30px;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 35px;
+}
+
+.score-box {
+    background: rgba(255,255,255,0.1);
+    padding: 15px 35px;
+    border-radius: 12px;
+}
+
+.score-box h3 {
+    color: #00e5ff;
+}
+
+.score-box p {
+    font-size: 35px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.battle {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.player h2 {
+    margin-bottom: 15px;
+}
+
+.choice {
+    font-size: 65px;
+    background: rgba(255,255,255,0.1);
+    width: 110px;
+    height: 110px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+.vs {
+    font-size: 25px;
+    font-weight: bold;
+    color: #ffcc00;
+}
+
+#result {
+    color: #00e5ff;
+    margin-bottom: 25px;
+    min-height: 30px;
+    animation: fadeIn 0.5s ease;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+button {
+    padding: 14px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #00bcd4;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00e5ff;
+    color: #141e30;
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 5px 20px rgba(0,229,255,0.4);
+}
+
+button:active {
+    transform: scale(0.9);
+}
+
+.reset {
+    margin-top: 25px;
+    background: #ff4757;
+}
+
+.reset:hover {
+    background: #ff6b81;
+    color: white;
+}
+
+.animate {
+    animation: shake 0.5s ease;
+}
+
+@keyframes shake {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    25% {
+        transform: translateY(-15px);
+    }
+
+    50% {
+        transform: translateY(10px);
+    }
+
+    75% {
+        transform: translateY(-8px);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .choice {
+        width: 85px;
+        height: 85px;
+        font-size: 50px;
+    }
+
+    button {
+        padding: 12px;
+    }
+}
